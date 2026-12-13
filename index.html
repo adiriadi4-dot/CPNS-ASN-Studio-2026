@@ -15,18 +15,16 @@
     --text: #0f172a;
     --muted: #475569;
     --border: #cbd5e1;
-    --success: #15803d;
-    --danger: #b91c1c;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
-  body { background: var(--bg); color: var(--text); line-height: 1.5; padding-bottom: 60px; }
+  body { background: var(--bg); color: var(--text); line-height: 1.5; padding-bottom: 64px; }
   header {
     background: linear-gradient(135deg, var(--primary), var(--primary-light));
     color: #fff; padding: 18px 20px; box-shadow: 0 2px 10px rgba(0,0,0,0.12);
   }
-  .header-inner { max-width: 1100px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
-  .brand h1 { font-size: 1.35rem; font-weight: 800; letter-spacing: 0.3px; }
-  .brand p { font-size: 0.85rem; opacity: 0.9; }
+  .header-inner { max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
+  .brand h1 { font-size: 1.35rem; font-weight: 800; }
+  .brand p { font-size: 0.85rem; opacity: 0.92; }
   .badge-free { background: #fef3c7; color: #92400e; padding: 3px 9px; border-radius: 99px; font-size: 0.72rem; font-weight: 800; vertical-align: middle; margin-left: 6px; }
   .pro-cta-btn {
     background: var(--accent); color: #fff; text-decoration: none; padding: 10px 18px;
@@ -36,13 +34,13 @@
   .pro-cta-btn:hover { background: var(--accent-hover); transform: translateY(-1px); }
 
   .pro-banner {
-    max-width: 1100px; margin: 14px auto 0; background: #fffbeb; border: 1px solid #fcd34d;
+    max-width: 1120px; margin: 14px auto 0; background: #fffbeb; border: 1px solid #fcd34d;
     padding: 12px 16px; border-radius: 10px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px;
   }
   .pro-banner span { font-size: 0.88rem; color: #78350f; }
 
   .nav-tabs {
-    max-width: 1100px; margin: 16px auto; display: flex; gap: 8px; overflow-x: auto; padding: 4px 12px;
+    max-width: 1120px; margin: 16px auto; display: flex; gap: 8px; overflow-x: auto; padding: 4px 12px;
   }
   .tab-btn {
     background: #fff; border: 1px solid var(--border); color: var(--muted); padding: 10px 14px;
@@ -50,7 +48,7 @@
   }
   .tab-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
 
-  .container { max-width: 1100px; margin: 0 auto; padding: 0 12px; }
+  .container { max-width: 1120px; margin: 0 auto; padding: 0 12px; }
   .tab-panel { display: none; }
   .tab-panel.active { display: block; }
 
@@ -58,16 +56,15 @@
   .card h2 { font-size: 1.15rem; color: var(--primary); margin-bottom: 6px; }
   .card p.sub { font-size: 0.88rem; color: var(--muted); margin-bottom: 14px; }
 
-  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; }
   label { display: block; font-size: 0.84rem; font-weight: 600; margin-bottom: 5px; color: #334155; }
   input, select, textarea {
     width: 100%; padding: 9px 11px; border: 1px solid var(--border); border-radius: 8px;
     font-size: 0.9rem; margin-bottom: 12px; background: #fff;
   }
-  textarea { min-height: 110px; resize: vertical; }
   .btn {
     background: var(--primary); color: #fff; border: none; padding: 10px 16px; border-radius: 8px;
-    font-weight: 600; font-size: 0.88rem; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
+    font-weight: 600; font-size: 0.88rem; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; text-decoration: none;
   }
   .btn:hover { background: var(--primary-light); }
   .btn-outline { background: #fff; color: var(--primary); border: 1px solid var(--primary); }
@@ -84,7 +81,7 @@
   .quiz-q { font-weight: 600; margin-bottom: 12px; font-size: 0.95rem; }
   .opt-btn {
     display: block; width: 100%; text-align: left; background: #fff; border: 1px solid var(--border);
-    padding: 10px 12px; border-radius: 8px; margin-bottom: 8px; cursor: pointer; font-size: 0.88rem; transition: 0.15s;
+    padding: 10px 12px; border-radius: 8px; margin-bottom: 8px; cursor: pointer; font-size: 0.88rem;
   }
   .opt-btn:hover { border-color: var(--primary); background: #f1f5f9; }
   .opt-btn.selected-good { background: #dcfce7; border-color: #16a34a; color: #14532d; font-weight: 600; }
@@ -101,11 +98,22 @@
 
   .checklist-item { display: flex; align-items: center; gap: 10px; padding: 8px 0; border-bottom: 1px solid #e2e8f0; font-size: 0.9rem; }
   .checklist-item input { width: auto; margin: 0; }
-
   .timer-display { font-size: 2.5rem; font-weight: 800; color: var(--primary); text-align: center; margin: 12px 0; font-variant-numeric: tabular-nums; }
-  .lock-box {
-    background: #fffbeb; border: 1px dashed #f59e0b; border-radius: 10px; padding: 16px; text-align: center; margin-top: 12px;
+
+  .pro-upsell-card {
+    background: linear-gradient(135deg, #fffbeb, #fef3c7); border: 1.5px solid #f59e0b;
+    border-radius: 12px; padding: 18px; margin-top: 14px;
   }
+  .pro-upsell-card h3 { color: #92400e; font-size: 1.02rem; margin-bottom: 6px; }
+  .pro-upsell-card ul { margin-left: 18px; font-size: 0.86rem; color: #78350f; margin-bottom: 12px; }
+  .pro-upsell-card li { margin-bottom: 4px; }
+
+  .ad-sponsor-bar {
+    background: #f8fafc; border: 1px dashed #94a3b8; border-radius: 10px; padding: 12px 14px;
+    margin-bottom: 16px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px;
+  }
+  .ad-sponsor-bar span { font-size: 0.84rem; color: #334155; }
+
   footer { text-align: center; font-size: 0.8rem; color: var(--muted); margin-top: 28px; padding: 0 12px; }
 </style>
 </head>
@@ -115,21 +123,21 @@
   <div class="header-inner">
     <div class="brand">
       <h1>CPNS / ASN Studio 2026 <span class="badge-free">EDISI GRATIS</span></h1>
-      <p>Toolkit Persiapan Berkas Anti-TMS, Kalkulator Skor & Latihan Kisi-Kisi SKD-SKB 2026</p>
+      <p>Berkas Anti-TMS (Ekspor Word .DOC), Kalkulator Skor &amp; Latihan Kisi-Kisi SKD-SKB 2026</p>
     </div>
-    <a href="https://lynk.id/riadi401" target="_blank" rel="noopener" class="pro-cta-btn">Buka Versi PRO Tanpa Batas &rarr;</a>
+    <a href="https://lynk.id/riadi401" target="_blank" rel="noopener" class="pro-cta-btn">Upgrade ke Versi PRO &rarr;</a>
   </div>
 </header>
 
 <div class="container">
   <div class="pro-banner">
-    <span><strong>Mode Uji Coba Gratis:</strong> Kuota ekspor surat <strong><span id="quotaLeft">3</span>x tersisa</strong> (dengan watermark) &amp; 2 soal latihan terbuka per subtes.</span>
-    <a href="https://lynk.id/riadi401" target="_blank" rel="noopener" class="btn btn-accent" style="padding:7px 13px;font-size:0.82rem;">Dapatkan Akses PRO Penuh</a>
+    <span><strong>Akses Gratis Aktif:</strong> Tersisa <strong><span id="quotaLeft">3</span>x unduhan Word (.DOC) gratis</strong> hari ini. Ingin tanpa watermark, bebas iklan &amp; bank soal lengkap?</span>
+    <a href="https://lynk.id/riadi401" target="_blank" rel="noopener" class="btn btn-accent" style="padding:7px 14px;font-size:0.82rem;">Buka Versi PRO Sekarang</a>
   </div>
 </div>
 
 <nav class="nav-tabs">
-  <button class="tab-btn active" onclick="switchTab('tab-berkas', this)">1. Berkas Anti-TMS</button>
+  <button class="tab-btn active" onclick="switchTab('tab-berkas', this)">1. Berkas Anti-TMS (.DOC)</button>
   <button class="tab-btn" onclick="switchTab('tab-kalkulator', this)">2. Kalkulator Peluang &amp; Skor</button>
   <button class="tab-btn" onclick="switchTab('tab-twk', this)">3. Pelatih TWK</button>
   <button class="tab-btn" onclick="switchTab('tab-tiu', this)">4. Latihan TIU</button>
@@ -140,44 +148,69 @@
 
 <main class="container">
 
+  <!-- Sponsor / Monetag Bar -->
+  <div class="ad-sponsor-bar">
+    <span><strong>Bonus Gratis:</strong> Dukung aplikasi gratis ini dengan mengunjungi tautan sponsor untuk membuka <strong>+2 Kuota Unduhan Word (.DOC)</strong> &amp; <strong>Soal Bonus</strong>!</span>
+    <a href="https://uplcm.com/4/12443458" target="_blank" rel="noopener" class="btn btn-outline" style="padding:7px 13px;font-size:0.82rem;" onclick="claimSponsorReward()">Klaim +2 Kuota &amp; Soal Bonus</a>
+  </div>
+
   <!-- TAB 1: BERKAS ANTI-TMS -->
   <section id="tab-berkas" class="tab-panel active">
     <div class="grid-2">
       <div class="card">
         <h2>Kompres &amp; Resize Foto/Scan Dokumen (100% Lokal)</h2>
-        <p class="sub">Proses berjalan langsung di peramban Anda. Data KTP, Pasfoto, dan Ijazah tidak pernah diunggah ke server mana pun.</p>
+        <p class="sub">Berjalan murni di peramban HP/Laptop Anda tanpa mengirim KTP, Pasfoto, atau Ijazah ke server.</p>
         <label>Pilih File Gambar (JPG/PNG):</label>
         <input type="file" id="imgInput" accept="image/jpeg,image/png">
         <label>Target Ukuran Maksimal (KB):</label>
         <select id="targetKb">
-          <option value="200">Maksimal 200 KB (Pasfoto / KTP)</option>
+          <option value="200">Maksimal 200 KB (Pasfoto Latar Merah / KTP)</option>
           <option value="500">Maksimal 500 KB (Scan Dokumen)</option>
           <option value="800">Maksimal 800 KB (Ijazah / Transkrip)</option>
         </select>
-        <button class="btn" onclick="compressImage()">Kompres &amp; Unduh Hasil</button>
+        <button class="btn" onclick="compressImage()">Kompres &amp; Unduh Gambar</button>
         <div id="compressStatus"></div>
       </div>
 
       <div class="card">
-        <h2>Generator Surat Lamaran CPNS 2026</h2>
-        <p class="sub">Buat draf surat lamaran rapi sesuai format instansi tujuan.</p>
+        <h2>Generator Surat Lamaran Resmi (Format Word .DOC)</h2>
+        <p class="sub">Hasil unduhan langsung berupa file Microsoft Word (.doc) berformat Times New Roman 12pt rapi siap cetak.</p>
+        <label>Jenis Dokumen Word:</label>
+        <select id="jenisDokumen">
+          <option value="lamaran">Surat Lamaran CPNS 2026 (.DOC)</option>
+          <option value="pernyataan">Surat Pernyataan 5 Poin CPNS (.DOC)</option>
+        </select>
         <label>Nama Lengkap &amp; Gelar:</label>
         <input type="text" id="namaPelamar" placeholder="Contoh: Ahmad Fauzi, S.Pd.">
+        <label>Tempat, Tanggal Lahir:</label>
+        <input type="text" id="ttlPelamar" placeholder="Contoh: Mataram, 14 Mei 1998">
         <label>Instansi Tujuan:</label>
         <input type="text" id="instansiTujuan" placeholder="Contoh: Kementerian Pendidikan Dasar dan Menengah">
         <label>Jabatan yang Dilamar:</label>
         <input type="text" id="jabatanDilamar" placeholder="Contoh: Ahli Pertama - Guru Seni Budaya">
         <label>Kualifikasi Pendidikan:</label>
         <input type="text" id="pendidikanPelamar" placeholder="Contoh: S-1 Pendidikan Seni Rupa">
-        <button class="btn" onclick="generateSurat()">Unduh Draf Surat (.TXT)</button>
+        <label>Alamat Domisili Saat Ini:</label>
+        <input type="text" id="alamatPelamar" placeholder="Contoh: Jl. Merdeka No. 12, Kota Mataram">
+        <button class="btn" onclick="generateWordDoc()">Unduh File Word (.DOC) Rapi</button>
         <div id="suratStatus"></div>
       </div>
     </div>
 
     <div class="card">
       <h2>Checklist Verifikasi Berkas Anti-TMS</h2>
-      <p class="sub">Centang setiap item sebelum unggah akhir di portal pendaftaran (tersimpan otomatis di browser Anda).</p>
+      <p class="sub">Centang setiap kelengkapan sebelum unggah akhir (otomatis tersimpan di perangkat Anda).</p>
       <div id="checklistContainer"></div>
+    </div>
+
+    <div class="pro-upsell-card">
+      <h3>Kenapa Banyak Pelamar Beralih ke CPNS Studio 2026 PRO?</h3>
+      <ul>
+        <li><strong>Hasil Word (.DOC) 100% Bersih Tanpa Footer Watermark:</strong> Pada versi gratis terdapat catatan kaki kecil di bagian bawah halaman Word; versi PRO menghasilkan dokumen resmi bersih tanpa tanda air sama sekali.</li>
+        <li><strong>Bebas Batas Unduhan &amp; Bebas Iklan:</strong> Buat puluhan variasi surat lamaran &amp; pernyataan untuk berbagai instansi kapan saja.</li>
+        <li><strong>Akses Penuh Bank Soal HOTS 2026 &amp; Generator Soal SKB AI:</strong> Latih soal sesuai kisi-kisi jabatan Anda.</li>
+      </ul>
+      <a href="https://lynk.id/riadi401" target="_blank" rel="noopener" class="btn btn-accent">Dapatkan Versi PRO Sekarang &rarr;</a>
     </div>
   </section>
 
@@ -224,8 +257,8 @@
     </div>
 
     <div class="card">
-      <h2>Siap Uji Mental dengan Simulasi CAT SKD Penuh (110 Soal / 100 Menit)?</h2>
-      <p class="sub">Setelah berlatih per materi di studio ini, uji kesiapan waktu Anda menggunakan bot simulasi CAT penuh.</p>
+      <h2>Uji Mental dengan Simulasi CAT SKD Penuh (110 Soal / 100 Menit)</h2>
+      <p class="sub">Setelah berlatih per materi di studio ini, uji ketahanan waktu Anda menggunakan bot Simulasi CAT penuh.</p>
       <a href="https://t.me/cat_skd_bot" target="_blank" rel="noopener" class="btn">Buka Simulasi CAT SKD CPNS (@cat_skd_bot) &rarr;</a>
     </div>
   </section>
@@ -234,15 +267,15 @@
   <section id="tab-twk" class="tab-panel">
     <div class="card">
       <h2>Flashcard Penalaran TWK (Kisi-Kisi 2026)</h2>
-      <p class="sub">Klik kartu untuk membalik antara studi kasus Empat Konsensus Kebangsaan, Integritas, dan Bahasa Indonesia.</p>
+      <p class="sub">Klik kartu untuk membalik studi kasus Empat Konsensus Kebangsaan, Integritas, dan Bahasa Indonesia.</p>
       <div class="flashcard" id="twkCard" onclick="flipCard()">
-        <div class="tag" id="fcTag">KARTU 1 / 2 — KLIK UNTUK LIHAT ANALISIS</div>
+        <div class="tag" id="fcTag">KARTU 1 / 3 — KLIK UNTUK LIHAT ANALISIS</div>
         <div class="content" id="fcText"></div>
       </div>
       <div style="display:flex;gap:8px;flex-wrap:wrap;">
         <button class="btn btn-outline" onclick="prevCard()">&larr; Sebelumnya</button>
         <button class="btn" onclick="nextCard()">Kartu Berikutnya &rarr;</button>
-        <a href="https://uplcm.com/4/12443458" target="_blank" rel="noopener" class="btn btn-outline" onclick="unlockBonus('twk')">Buka 1 Kartu Bonus Gratis</a>
+        <a href="https://uplcm.com/4/12443458" target="_blank" rel="noopener" class="btn btn-outline" onclick="claimSponsorReward()">Buka Kartu Bonus Sponsor</a>
       </div>
     </div>
 
@@ -250,9 +283,9 @@
       <h2>Latihan Soal TWK Penalaran 2026</h2>
       <p class="sub">Mencakup Empat Konsensus Kebangsaan, Bela Negara, dan Bahasa Indonesia (Evaluasi Informasi).</p>
       <div id="twkQuizList"></div>
-      <div class="lock-box">
-        <strong>Ingin 50+ Bank Soal TWK HOTS 2026 + Pembahasan Lengkap?</strong><br>
-        <span style="font-size:0.85rem;color:#78350f;">Tersedia lengkap pada versi PRO tanpa batas.</span><br><br>
+      <div class="pro-upsell-card">
+        <h3>Ingin Melatih Lebih Banyak Paket Soal TWK HOTS 2026?</h3>
+        <p style="font-size:0.86rem;color:#78350f;margin-bottom:10px;">Versi PRO membuka seluruh bank soal TWK penalaran studi kasus lengkap beserta kunci analisis mendalam tanpa iklan.</p>
         <a href="https://lynk.id/riadi401" target="_blank" rel="noopener" class="btn btn-accent">Upgrade ke CPNS Studio PRO</a>
       </div>
     </div>
@@ -264,9 +297,9 @@
       <h2>Latihan Soal TIU — Kisi-Kisi Terbaru 2026</h2>
       <p class="sub">Fokus pada pembaruan 2026: Penalaran Induktif (Verbal), Deret &amp; Perbandingan Kuantitatif (Numerik), serta Penalaran Matriks (Figural).</p>
       <div id="tiuQuizList"></div>
-      <div class="lock-box">
-        <strong>Buka Paket Lengkap TIU 2026 (Penalaran Induktif, Kuantitatif 3 Data &amp; Matriks Figural)</strong><br>
-        <span style="font-size:0.85rem;color:#78350f;">Dilengkapi trik hitung cepat dan pembahasan langkah demi langkah di versi PRO.</span><br><br>
+      <div class="pro-upsell-card">
+        <h3>Buka Paket Lengkap TIU 2026 (Penalaran Induktif, Kuantitatif 3 Data &amp; Matriks Figural)</h3>
+        <p style="font-size:0.86rem;color:#78350f;margin-bottom:10px;">Dilengkapi trik hitung cepat dan pembahasan langkah demi langkah di Versi PRO.</p>
         <a href="https://lynk.id/riadi401" target="_blank" rel="noopener" class="btn btn-accent">Dapatkan Versi PRO di Lynk.id</a>
       </div>
     </div>
@@ -278,9 +311,9 @@
       <h2>Latihan Soal TKP (Sistem Skor Bertingkat 1–5)</h2>
       <p class="sub">Mencakup aspek Adaptasi Teknologi Informasi dan Komunikasi, Pelayanan Publik, Jejaring Kerja, dan Anti-Radikalisme.</p>
       <div id="tkpQuizList"></div>
-      <div class="lock-box">
-        <strong>Latih Puluhan Kasus TKP Skor 5 Anti-Jebakan</strong><br>
-        <span style="font-size:0.85rem;color:#78350f;">Akses seluruh skenario birokrasi &amp; pelayanan publik 2026 di versi PRO.</span><br><br>
+      <div class="pro-upsell-card">
+        <h3>Kuasai Pola Jawaban Skor 5 Anti-Jebakan</h3>
+        <p style="font-size:0.86rem;color:#78350f;margin-bottom:10px;">Akses seluruh skenario birokrasi &amp; pelayanan publik 2026 di Versi PRO.</p>
         <a href="https://lynk.id/riadi401" target="_blank" rel="noopener" class="btn btn-accent">Buka Akses PRO Penuh</a>
       </div>
     </div>
@@ -295,12 +328,12 @@
       <select id="skbCategory" onchange="renderSkb()">
         <option value="guru">Tenaga Pendidik / Guru (Pedagogik &amp; Asesmen)</option>
         <option value="teknis">Teknis &amp; Administrasi Pemerintahan</option>
-        <option value="nakes">Tenaga Kesehatan (Etika &amp; Pelayanan Klinis)</option>
+        <option value="nakes">Tenaga Kesehatan (Keselamatan Pasien &amp; Etika Klinis)</option>
       </select>
       <div id="skbQuizList"></div>
-      <div class="lock-box">
-        <strong>Butuh Generator Soal SKB Otomatis Sesuai Kisi-Kisi PermenPANRB Jabatan Anda?</strong><br>
-        <span style="font-size:0.85rem;color:#78350f;">Fitur Generator Soal SKB kustom + bank soal lengkap tersedia khusus di versi PRO.</span><br><br>
+      <div class="pro-upsell-card">
+        <h3>Butuh Generator Soal SKB Otomatis Sesuai Kisi-Kisi Jabatan Anda?</h3>
+        <p style="font-size:0.86rem;color:#78350f;margin-bottom:10px;">Di Versi PRO, Anda cukup mengetik nama jabatan/kisi-kisi PermenPANRB untuk membuat soal latihan SKB kustom tanpa batas.</p>
         <a href="https://lynk.id/riadi401" target="_blank" rel="noopener" class="btn btn-accent">Upgrade ke Versi PRO</a>
       </div>
     </div>
@@ -337,13 +370,13 @@
 </main>
 
 <footer>
-  CPNS / ASN Studio 2026 &mdash; Alat bantu belajar mandiri, simulasi skor, dan persiapan berkas. Bukan portal resmi instansi pemerintah.
+  CPNS / ASN Studio 2026 (Edisi Gratis) &mdash; Alat bantu belajar mandiri, simulasi skor, dan persiapan berkas. Bukan portal resmi instansi pemerintah.
 </footer>
 
 <script>
-// State & Kuota Gratis
-let exportQuota = parseInt(localStorage.getItem('cpns_free_quota') || '3', 10);
-let bonusUnlocked = JSON.parse(localStorage.getItem('cpns_free_bonus') || '{}');
+// Kuota & Bonus Sponsor
+let exportQuota = parseInt(localStorage.getItem('cpns_free_quota_v2') || '3', 10);
+let sponsorUnlocked = localStorage.getItem('cpns_free_sponsor_v2') === '1';
 document.getElementById('quotaLeft').textContent = exportQuota;
 
 function switchTab(tabId, btn) {
@@ -353,22 +386,31 @@ function switchTab(tabId, btn) {
   btn.classList.add('active');
 }
 
-function useFreeQuota() {
+function claimSponsorReward() {
+  exportQuota += 2;
+  sponsorUnlocked = true;
+  localStorage.setItem('cpns_free_quota_v2', exportQuota);
+  localStorage.setItem('cpns_free_sponsor_v2', '1');
+  document.getElementById('quotaLeft').textContent = exportQuota;
+  renderTwkCards();
+  renderAllQuizzes();
+}
+
+function consumeWordQuota() {
   if (exportQuota <= 0) {
-    alert('Kuota ekspor gratis (3x) telah habis. Silakan upgrade ke Versi PRO di Lynk.id untuk ekspor tanpa batas dan tanpa watermark.');
-    window.open('https://lynk.id/riadi401', '_blank');
+    const goSponsor = confirm('Kuota unduhan Word (.DOC) gratis Anda telah habis.\n\nKlik OK untuk membuka halaman sponsor (+2 kuota gratis) atau Cancel untuk menuju Versi PRO tanpa batas & tanpa watermark.');
+    if (goSponsor) {
+      window.open('https://uplcm.com/4/12443458', '_blank');
+      claimSponsorReward();
+    } else {
+      window.open('https://lynk.id/riadi401', '_blank');
+    }
     return false;
   }
   exportQuota--;
-  localStorage.setItem('cpns_free_quota', exportQuota);
+  localStorage.setItem('cpns_free_quota_v2', exportQuota);
   document.getElementById('quotaLeft').textContent = exportQuota;
   return true;
-}
-
-function unlockBonus(key) {
-  bonusUnlocked[key] = true;
-  localStorage.setItem('cpns_free_bonus', JSON.stringify(bonusUnlocked));
-  setTimeout(() => { renderTwkCards(); }, 600);
 }
 
 // TAB 1: Kompres Gambar Lokal
@@ -416,42 +458,105 @@ function compressImage() {
   reader.readAsDataURL(file);
 }
 
-// TAB 1: Generator Surat Lamaran
-function generateSurat() {
-  if (!useFreeQuota()) return;
-  const nama = document.getElementById('namaPelamar').value || '[Nama Lengkap]';
-  const instansi = document.getElementById('instansiTujuan').value || '[Nama Instansi]';
-  const jabatan = document.getElementById('jabatanDilamar').value || '[Nama Jabatan]';
-  const pendidikan = document.getElementById('pendidikanPelamar').value || '[Kualifikasi Pendidikan]';
-  const isi = `[DRAF VERSI GRATIS - CPNS STUDIO 2026]
-Upgrade ke Versi PRO untuk menghilangkan watermark ini.
+// TAB 1: Generator File Word (.DOC) Rapi
+function generateWordDoc() {
+  if (!consumeWordQuota()) return;
 
-Perihal: Lamaran Seleksi Calon Pegawai Negeri Sipil (CPNS) Tahun 2026
+  const jenis = document.getElementById('jenisDokumen').value;
+  const nama = document.getElementById('namaPelamar').value.trim() || 'Ahmad Fauzi, S.Pd.';
+  const ttl = document.getElementById('ttlPelamar').value.trim() || 'Mataram, 14 Mei 1998';
+  const instansi = document.getElementById('instansiTujuan').value.trim() || 'Kementerian Pendidikan Dasar dan Menengah';
+  const jabatan = document.getElementById('jabatanDilamar').value.trim() || 'Ahli Pertama - Guru';
+  const pendidikan = document.getElementById('pendidikanPelamar').value.trim() || 'S-1 Pendidikan';
+  const alamat = document.getElementById('alamatPelamar').value.trim() || 'Jl. Merdeka No. 12, Kota Mataram';
 
-Yth. Pimpinan ${instansi}
-di Tempat
+  let bodyContent = '';
+  let fileName = '';
 
-Dengan hormat,
-Saya yang bertanda tangan di bawah ini:
-Nama                    : ${nama}
-Kualifikasi Pendidikan  : ${pendidikan}
-Jabatan yang Dilamar    : ${jabatan}
+  if (jenis === 'lamaran') {
+    fileName = 'Surat_Lamaran_CPNS_2026.doc';
+    bodyContent = `
+      <p style="margin-bottom:14pt;">Perihal : Lamaran Seleksi Calon Pegawai Negeri Sipil (CPNS) Tahun 2026</p>
+      <p style="margin-bottom:14pt;">Yth. Pimpinan ${instansi}<br>di Tempat</p>
+      <p style="margin-bottom:10pt;">Dengan hormat,<br>Saya yang bertanda tangan di bawah ini:</p>
+      <table style="border-collapse:collapse;margin-left:18pt;margin-bottom:12pt;width:92%;">
+        <tr><td style="width:170pt;padding:2pt 0;">Nama</td><td style="padding:2pt 0;">: ${nama}</td></tr>
+        <tr><td style="padding:2pt 0;">Tempat, Tanggal Lahir</td><td style="padding:2pt 0;">: ${ttl}</td></tr>
+        <tr><td style="padding:2pt 0;">Kualifikasi Pendidikan</td><td style="padding:2pt 0;">: ${pendidikan}</td></tr>
+        <tr><td style="padding:2pt 0;">Jabatan yang Dilamar</td><td style="padding:2pt 0;">: ${jabatan}</td></tr>
+        <tr><td style="padding:2pt 0;">Alamat Domisili</td><td style="padding:2pt 0;">: ${alamat}</td></tr>
+      </table>
+      <p style="text-align:justify;margin-bottom:10pt;">Dengan ini mengajukan permohonan untuk mengikuti seleksi Calon Pegawai Negeri Sipil (CPNS) Tahun 2026 di lingkungan ${instansi}. Sebagai bahan pertimbangan, bersama ini saya lampirkan dokumen persyaratan administrasi yang telah diunggah melalui portal pendaftaran resmi sesuai ketentuan yang berlaku.</p>
+      <p style="text-align:justify;margin-bottom:22pt;">Demikian surat lamaran ini saya buat dengan sebenar-benarnya. Atas perhatian dan kesempatan yang diberikan Bapak/Ibu, saya ucapkan terima kasih.</p>
+      <table style="width:100%;border-collapse:collapse;">
+        <tr>
+          <td style="width:55%;"></td>
+          <td style="width:45%;text-align:left;">
+            Hormat saya,<br><br>
+            <span style="font-size:9.5pt;color:#555;">[Tempel e-Meterai Rp10.000 &amp; Tanda Tangan]</span><br><br><br>
+            <strong><u>${nama}</u></strong>
+          </td>
+        </tr>
+      </table>`;
+  } else {
+    fileName = 'Surat_Pernyataan_5_Poin_CPNS_2026.doc';
+    bodyContent = `
+      <p style="text-align:center;font-weight:bold;font-size:13pt;margin-bottom:16pt;">SURAT PERNYATAAN</p>
+      <p style="margin-bottom:10pt;">Yang bertanda tangan di bawah ini:</p>
+      <table style="border-collapse:collapse;margin-left:18pt;margin-bottom:12pt;width:92%;">
+        <tr><td style="width:170pt;padding:2pt 0;">Nama</td><td style="padding:2pt 0;">: ${nama}</td></tr>
+        <tr><td style="padding:2pt 0;">Tempat, Tanggal Lahir</td><td style="padding:2pt 0;">: ${ttl}</td></tr>
+        <tr><td style="padding:2pt 0;">Kualifikasi Pendidikan</td><td style="padding:2pt 0;">: ${pendidikan}</td></tr>
+        <tr><td style="padding:2pt 0;">Jabatan yang Dilamar</td><td style="padding:2pt 0;">: ${jabatan}</td></tr>
+        <tr><td style="padding:2pt 0;">Alamat Domisili</td><td style="padding:2pt 0;">: ${alamat}</td></tr>
+      </table>
+      <p style="margin-bottom:8pt;">Dengan ini menyatakan dengan sesungguhnya, bahwa saya:</p>
+      <ol style="margin-left:18pt;text-align:justify;margin-bottom:12pt;">
+        <li style="margin-bottom:4pt;">Tidak pernah dipidana dengan pidana penjara berdasarkan putusan pengadilan yang sudah mempunyai kekuatan hukum tetap karena melakukan tindak pidana dengan pidana penjara 2 (dua) tahun atau lebih;</li>
+        <li style="margin-bottom:4pt;">Tidak pernah diberhentikan dengan hormat tidak atas permintaan sendiri atau tidak dengan hormat sebagai Calon PNS, PNS, PPPK, prajurit Tentara Nasional Indonesia, anggota Kepolisian Negara Republik Indonesia, atau diberhentikan tidak dengan hormat sebagai pegawai swasta;</li>
+        <li style="margin-bottom:4pt;">Tidak berkedudukan sebagai calon PNS, PNS, prajurit Tentara Nasional Indonesia, atau anggota Kepolisian Negara Republik Indonesia;</li>
+        <li style="margin-bottom:4pt;">Tidak menjadi anggota atau pengurus partai politik atau terlibat politik praktis;</li>
+        <li style="margin-bottom:4pt;">Bersedia ditempatkan di seluruh wilayah Negara Kesatuan Republik Indonesia atau negara lain yang ditentukan oleh Instansi Pemerintah.</li>
+      </ol>
+      <p style="text-align:justify;margin-bottom:20pt;">Demikian pernyataan ini saya buat dengan sesungguhnya, dan saya bersedia dituntut di pengadilan serta bersedia menerima segala tindakan yang diambil oleh Instansi Pemerintah, apabila di kemudian hari terbukti pernyataan saya ini tidak benar.</p>
+      <table style="width:100%;border-collapse:collapse;">
+        <tr>
+          <td style="width:55%;"></td>
+          <td style="width:45%;text-align:left;">
+            Yang membuat pernyataan,<br><br>
+            <span style="font-size:9.5pt;color:#555;">[Tempel e-Meterai Rp10.000 &amp; Tanda Tangan]</span><br><br><br>
+            <strong><u>${nama}</u></strong>
+          </td>
+        </tr>
+      </table>`;
+  }
 
-Dengan ini mengajukan permohonan untuk mengikuti seleksi Calon Pegawai Negeri Sipil di lingkungan ${instansi}. Sebagai bahan pertimbangan, saya lampirkan dokumen persyaratan sesuai ketentuan pendaftaran secara daring.
+  const wordHtml = `
+  <html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://www.w3.org/TR/REC-html40'>
+  <head><meta charset='utf-8'><title>${fileName}</title>
+  <style>
+    @page { size: A4; margin: 2.2cm 2.2cm 2.2cm 2.5cm; }
+    body { font-family: 'Times New Roman', Times, serif; font-size: 12pt; line-height: 1.45; color: #000; }
+  </style>
+  </head>
+  <body>
+    ${bodyContent}
+    <p style="margin-top:28pt;padding-top:6pt;border-top:0.5pt solid #ccc;font-size:8.5pt;color:#666;text-align:center;">
+      Disusun menggunakan CPNS / ASN Studio 2026 (Edisi Gratis) &bull; Dapatkan dokumen 100% bersih tanpa catatan kaki di Versi PRO
+    </p>
+  </body></html>`;
 
-Demikian surat lamaran ini saya buat dengan sebenar-benarnya. Atas perhatian Bapak/Ibu, saya ucapkan terima kasih.
-
-Hormat saya,
-(e-Meterai & Tanda Tangan)
-
-${nama}`;
-
-  const blob = new Blob([isi], { type: 'text/plain;charset=utf-8' });
+  const blob = new Blob(['\ufeff', wordHtml], { type: 'application/msword' });
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob);
-  a.download = 'Draf_Surat_Lamaran_CPNS_2026.txt';
+  a.download = fileName;
   a.click();
-  document.getElementById('suratStatus').innerHTML = '<div class="alert alert-success">Draf surat lamaran berhasil diunduh!</div>';
+
+  document.getElementById('suratStatus').innerHTML = `
+    <div class="alert alert-success">
+      File Word <strong>${fileName}</strong> berhasil diunduh dan siap dibuka di Microsoft Word / WPS Office!<br>
+      <span style="font-size:0.82rem;">Ingin hasil Word bersih tanpa catatan kaki bawah halaman? <a href="https://lynk.id/riadi401" target="_blank" style="font-weight:700;color:#92400e;">Buka Versi PRO &rarr;</a></span>
+    </div>`;
 }
 
 // TAB 1: Checklist
@@ -464,7 +569,7 @@ const checklistItems = [
   'Sertifikat Akreditasi Perguruan Tinggi & Program Studi pada tahun kelulusan'
 ];
 function renderChecklist() {
-  const saved = JSON.parse(localStorage.getItem('cpns_checklist') || '{}');
+  const saved = JSON.parse(localStorage.getItem('cpns_checklist_v2') || '{}');
   const container = document.getElementById('checklistContainer');
   container.innerHTML = checklistItems.map((item, idx) => `
     <label class="checklist-item">
@@ -474,9 +579,9 @@ function renderChecklist() {
   `).join('');
 }
 function toggleCheck(idx, val) {
-  const saved = JSON.parse(localStorage.getItem('cpns_checklist') || '{}');
+  const saved = JSON.parse(localStorage.getItem('cpns_checklist_v2') || '{}');
   saved[idx] = val;
-  localStorage.setItem('cpns_checklist', JSON.stringify(saved));
+  localStorage.setItem('cpns_checklist_v2', JSON.stringify(saved));
 }
 
 // TAB 2: Kalkulator
@@ -517,34 +622,38 @@ function hitungIntegrasi() {
 const twkCardsData = [
   {
     front: 'KASUS 1 (Empat Konsensus Kebangsaan): Sebuah unit pelayanan mengutamakan pemohon yang berasal dari daerah asal yang sama dengan petugas loket.',
-    back: 'ANALISIS: Melanggar prinsip Bhinneka Tunggal Ika dan keadilan sosial (Sila ke-5). ASN wajib memberikan layanan setara tanpa diskriminasi suku, asal daerah, maupun golongan.'
+    back: 'ANALISIS: Melanggar prinsip Bhinneka Tunggal Ika dan Sila ke-5 Pancasila. ASN wajib memberikan pelayanan setara tanpa diskriminasi suku, asal daerah, maupun golongan.'
   },
   {
     front: 'KASUS 2 (Integritas & Antikorupsi): Rekan tim menawarkan uang terima kasih dari vendor pengadaan karena proses verifikasi selesai tepat waktu.',
-    back: 'ANALISIS: Termasuk gratifikasi yang wajib ditolak secara tegas dan dilaporkan sesuai ketentuan pengendalian gratifikasi, meskipun pekerjaan dilakukan sesuai prosedur.'
+    back: 'ANALISIS: Termasuk gratifikasi yang wajib ditolak secara tegas dan dilaporkan ke Unit Pengendalian Gratifikasi, meskipun pekerjaan dilakukan sesuai prosedur.'
   },
   {
-    front: 'KASUS 3 BONUS (Bahasa Indonesia - Kisi 2026): Mengapa kalimat "Bagi seluruh peserta diharapkan hadir tepat waktu" tidak efektif?',
+    front: 'KASUS 3 (Bahasa Indonesia - Kisi 2026): Mengapa kalimat "Bagi seluruh peserta diharapkan hadir tepat waktu" tidak efektif?',
     back: 'ANALISIS: Penggunaan preposisi "Bagi" di awal kalimat menghilangkan fungsi subjek. Perbaikan: hilangkan kata "Bagi" sehingga "Seluruh peserta" menjadi subjek kalimat.'
+  },
+  {
+    front: 'KASUS 4 BONUS SPONSOR (Bela Negara Profesi): Bagaimana wujud bela negara seorang ASN tenaga teknis/pendidik di era digital?',
+    back: 'ANALISIS: Menjaga keamanan data negara/publik, menangkal disinformasi pemecah belah bangsa, serta meningkatkan kompetensi profesional demi daya saing nasional.'
   }
 ];
 let fcIdx = 0;
 let fcFlipped = false;
 
 function renderTwkCards() {
-  const maxCards = bonusUnlocked['twk'] ? twkCardsData.length : 2;
+  const maxCards = sponsorUnlocked ? twkCardsData.length : 3;
   if (fcIdx >= maxCards) fcIdx = 0;
   document.getElementById('fcTag').textContent = `KARTU ${fcIdx + 1} / ${maxCards} — KLIK UNTUK MEMBALIK`;
   document.getElementById('fcText').textContent = fcFlipped ? twkCardsData[fcIdx].back : twkCardsData[fcIdx].front;
 }
 function flipCard() { fcFlipped = !fcFlipped; renderTwkCards(); }
-function nextCard() { const maxCards = bonusUnlocked['twk'] ? twkCardsData.length : 2; fcIdx = (fcIdx + 1) % maxCards; fcFlipped = false; renderTwkCards(); }
-function prevCard() { const maxCards = bonusUnlocked['twk'] ? twkCardsData.length : 2; fcIdx = (fcIdx - 1 + maxCards) % maxCards; fcFlipped = false; renderTwkCards(); }
+function nextCard() { const maxCards = sponsorUnlocked ? twkCardsData.length : 3; fcIdx = (fcIdx + 1) % maxCards; fcFlipped = false; renderTwkCards(); }
+function prevCard() { const maxCards = sponsorUnlocked ? twkCardsData.length : 3; fcIdx = (fcIdx - 1 + maxCards) % maxCards; fcFlipped = false; renderTwkCards(); }
 
 const twkQuestions = [
   {
     sub: 'TWK — Empat Konsensus Kebangsaan (2026)',
-    q: 'Dalam rapat penyusunan program kerja kelurahan, muncul usulan untuk meniadakan kegiatan lintas umat beragama demi efisiensi anggaran, padahal kegiatan tersebut selama ini meredam potensi gesekan sosial. Sikap paling tepat sebagai ASN adalah...',
+    q: 'Dalam rapat penyusunan program kerja kelurahan, muncul usulan meniadakan kegiatan lintas umat beragama demi efisiensi anggaran, padahal kegiatan tersebut selama ini meredam potensi gesekan sosial. Sikap paling tepat sebagai ASN adalah...',
     opts: [
       'Menyetujui penghapusan kegiatan karena efisiensi anggaran adalah prioritas utama',
       'Mempertahankan ruang dialog dan kolaborasi lintas warga dengan skema pembiayaan yang lebih hemat dan partisipatif',
@@ -564,7 +673,19 @@ const twkQuestions = [
       'Mengubah "standar operasional prosedur" menjadi "SOP-SOP"'
     ],
     ans: 0,
-    exp: 'Dalam struktur kalimat majemuk bertingkat yang diawali konjungsi keterangan tujuan ("Untuk..."), tidak boleh diikuti kata penghubung "maka" pada induk kalimat.'
+    exp: 'Dalam kalimat majemuk bertingkat yang diawali konjungsi keterangan tujuan ("Untuk..."), tidak boleh diikuti kata penghubung "maka" pada induk kalimat.'
+  },
+  {
+    sub: 'TWK BONUS SPONSOR — Integritas & Akuntabilitas',
+    q: 'Saat menyusun laporan realisasi kegiatan, Anda menemukan sisa anggaran perjalanan dinas sebesar Rp750.000 yang belum terpakai. Langkah yang paling berintegritas adalah...',
+    opts: [
+      'Membagikan sisa dana secara merata kepada anggota tim yang ikut bertugas',
+      'Mengembalikan sisa dana ke kas negara sesuai prosedur pertanggungjawaban keuangan',
+      'Menggunakan sisa dana untuk membeli perlengkapan rapat tanpa bukti kuitansi',
+      'Menyimpannya sebagai dana cadangan pribadi untuk kegiatan bulan depan'
+    ],
+    ans: 1,
+    exp: 'Sisa dana perjalanan dinas wajib dipertanggungjawabkan secara transparan dan disetorkan kembali ke kas negara sesuai ketentuan pengelolaan keuangan negara.'
   }
 ];
 
@@ -585,18 +706,20 @@ const tiuQuestions = [
   {
     sub: 'TIU Numerik — Perbandingan Kuantitatif (Kisi-Kisi 2026)',
     q: 'Diketahui x adalah harga 1 buku setelah diskon 20% dari harga awal Rp50.000, sedangkan y = Rp42.000. Hubungan antara x dan y yang tepat adalah...',
-    opts: [
-      'x > y',
-      'x < y',
-      'x = y',
-      'Hubungan x dan y tidak dapat ditentukan'
-    ],
+    opts: ['x > y', 'x < y', 'x = y', 'Hubungan x dan y tidak dapat ditentukan'],
     ans: 1,
     exp: 'x = 80% x Rp50.000 = Rp40.000. Karena y = Rp42.000, maka x < y.'
+  },
+  {
+    sub: 'TIU BONUS SPONSOR — Penalaran Matriks 3x3 (Kisi-Kisi 2026)',
+    q: 'Pada matriks simbol 3x3: Baris 1 berisi (1 lingkaran, 2 lingkaran, 3 lingkaran). Baris 2 berisi (2 segitiga, 3 segitiga, 4 segitiga). Baris 3 berisi (3 persegi, 4 persegi, ?). Elemen yang tepat adalah...',
+    opts: ['4 persegi', '5 persegi', '5 lingkaran', '6 persegi'],
+    ans: 1,
+    exp: 'Setiap baris mempertahankan jenis bangun yang sama dengan jumlah bertambah +1 dari kolom kiri ke kanan (3, 4, 5 persegi).'
   }
 ];
 
-// TAB 5: TKP 2026 (Skor 1-5)
+// TAB 5: TKP 2026
 const tkpQuestions = [
   {
     sub: 'TKP — Adaptasi Teknologi Informasi & Komunikasi (Kisi-Kisi 2026)',
@@ -607,7 +730,7 @@ const tkpQuestions = [
       { text: 'Mengambil alih seluruh pekerjaan pengarsipannya seterusnya agar cepat selesai', score: 3 },
       { text: 'Membiarkannya bekerja dengan cara lama karena itu tanggung jawab masing-masing', score: 1 }
     ],
-    exp: 'Skor 5: Mendampingi rekan kerja beradaptasi dengan teknologi baru menunjukkan kolaborasi sekaligus penguasaan TIK yang membangun kapasitas tim secara berkelanjutan.'
+    exp: 'Skor 5: Mendampingi rekan kerja beradaptasi dengan teknologi baru menunjukkan kolaborasi sekaligus penguasaan TIK yang membangun kapasitas tim.'
   },
   {
     sub: 'TKP — Pelayanan Publik (Kisi-Kisi 2026)',
@@ -654,8 +777,9 @@ const skbBank = {
 };
 
 function renderQuizList(list, containerId, isTkp = false) {
+  const visibleList = sponsorUnlocked ? list : list.slice(0, 2);
   const container = document.getElementById(containerId);
-  container.innerHTML = list.map((item, qIdx) => {
+  container.innerHTML = visibleList.map((item, qIdx) => {
     const optsHtml = item.opts.map((opt, oIdx) => {
       if (isTkp) {
         return `<button class="opt-btn" onclick="answerTkp(this, ${qIdx}, ${oIdx}, ${opt.score})">${String.fromCharCode(65+oIdx)}. ${opt.text}</button>`;
@@ -695,6 +819,13 @@ function answerTkp(btn, qIdx, oIdx, score) {
 function renderSkb() {
   const cat = document.getElementById('skbCategory').value;
   renderQuizList(skbBank[cat], 'skbQuizList', false);
+}
+
+function renderAllQuizzes() {
+  renderQuizList(twkQuestions, 'twkQuizList', false);
+  renderQuizList(tiuQuestions, 'tiuQuizList', false);
+  renderQuizList(tkpQuestions, 'tkpQuizList', true);
+  renderSkb();
 }
 
 // TAB 7: Timer & Wawancara
@@ -750,10 +881,7 @@ function renderWawancara() {
 // Init
 renderChecklist();
 renderTwkCards();
-renderQuizList(twkQuestions, 'twkQuizList', false);
-renderQuizList(tiuQuestions, 'tiuQuizList', false);
-renderQuizList(tkpQuestions, 'tkpQuizList', true);
-renderSkb();
+renderAllQuizzes();
 renderWawancara();
 </script>
 </body>
